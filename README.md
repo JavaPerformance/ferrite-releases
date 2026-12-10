@@ -1,18 +1,16 @@
 # Ferrite Studio
 
-**[Windows x64 ZIP](https://github.com/JavaPerformance/ferrite-releases/releases/download/v1.0.0-rc.3/Ferrite-Windows-x86_64.zip)** · **[Mac – Apple silicon ZIP](https://github.com/JavaPerformance/ferrite-releases/releases/download/v1.0.0-rc.3/Ferrite-macOS-arm64.zip)** · **[Mac – Intel ZIP](https://github.com/JavaPerformance/ferrite-releases/releases/download/v1.0.0-rc.3/Ferrite-macOS-x86_64.zip)** · **[Linux x86-64 tar.gz](https://github.com/JavaPerformance/ferrite-releases/releases/download/v1.0.0-rc.3/Ferrite-Linux-x86_64.tar.gz)**
+**Release candidate 3 is building for Windows x64, Linux x86-64, Apple silicon and Intel Mac.** [Public releases and checksums](https://github.com/JavaPerformance/ferrite-releases/releases)
 
-The links above go live when **1.0.0-rc.3** is published. [All releases and checksums](https://github.com/JavaPerformance/ferrite-releases/releases)
+Boot a ZX Spectrum, write a game in BASIC, C or Z80 assembly, and step through it in the debugger. Ferrite BASIC is our independent implementation of the Boriel ZX BASIC dialect, created by José Manuel Rodríguez de la Rosa (“Boriel”) and developed with the Boriel BASIC contributors. Ferrite also includes a C compiler for the Z80 and a Game Kit for all three languages. Across 24 typed BASIC benchmarks on the emulated 48K, Ferrite BASIC’s generated code ran **3.67× as fast as Boriel zxbc** (geometric mean, zxbc 1.19.0 at `-O2`).
 
-Boot a ZX Spectrum, write a game in BASIC, C or Z80 assembly, and step through it in the debugger. Ferrite includes a C compiler for the Z80 and a Game Kit for all three languages. Across 24 typed BASIC benchmarks on the emulated 48K, Ferrite BASIC’s generated code ran **3.67× as fast as Boriel zxbc** (geometric mean, zxbc 1.19.0 at `-O2`).
+[![Ferrite Studio showing the game Library, a ZX Spectrum 48K at startup and the AI Designer](docs/screenshots/emulator-library.png)](docs/screenshots/emulator-library.png)
 
-[![A freshly booted ZX Spectrum 128K in Ferrite Studio, with the Sinclair ROM menu and live Z80 disassembly](docs/screenshots/studio-startup.png)](docs/screenshots/studio-startup.png)
-
-*The 128K after power-on. The debugger shows the ROM instructions running while the machine waits for a menu selection.*
+*The 48K startup screen with the CRT filter, the game Library on the left and the AI Designer on the right.*
 
 ## Getting started
 
-Extract the whole archive. On Windows, open `ferrite.exe`. On macOS, open `Ferrite.app`. On Linux, run `./ferrite`. The package includes the compiler, Game Kit, twenty editable games and offline guides for Studio, C, BASIC and the Kit.
+Extract the whole archive. On Windows, open `ferrite.exe`. On macOS, open `Ferrite.app`. On Linux, run `./install.sh` inside the extracted folder to add Ferrite Studio to your applications menu. The package includes the compiler, Game Kit, twenty editable games and offline guides for Studio, C, BASIC and the Kit.
 
 To play a tape or snapshot, choose **File → Open**. To build your first game, copy the packaged `games` folder somewhere writable. In Studio, choose **File → Open project…**, select `games/anthology/wick-and-wicker/ferrite-game.toml` in your copy, then choose **Build & Run**. Click the Spectrum picture and press **Space** to start.
 
