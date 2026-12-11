@@ -1,9 +1,11 @@
 # Ferrite Studio downloads
 
-This is the public home for ready-to-run builds of Ferrite Studio, the ZX Spectrum emulator and game development studio.
+**Download Ferrite Studio RC3**
 
-**[Browse releases and download Ferrite](https://github.com/JavaPerformance/ferrite-releases/releases)**
+**[Linux x86-64 (tar.gz)](https://github.com/JavaPerformance/ferrite-releases/releases/download/rc3-preview/Ferrite-Linux-x86_64.tar.gz)** · **[Mac Apple silicon (ZIP)](https://github.com/JavaPerformance/ferrite-releases/releases/download/rc3-preview/Ferrite-macOS-arm64.zip)** · **[Mac Intel (ZIP)](https://github.com/JavaPerformance/ferrite-releases/releases/download/rc3-preview/Ferrite-macOS-x86_64.zip)**
 
-The first public release candidate, RC3, is being prepared. Once published, open its **Assets** list to download the archive for your computer, the Studio manual or the SHA-256 checksums.
+Windows x64 is still building. [Checksums](https://github.com/JavaPerformance/ferrite-releases/releases/download/rc3-preview/SHA256SUMS) · [All releases](https://github.com/JavaPerformance/ferrite-releases/releases)
 
-Ferrite’s source code and development documentation live in the private [main Ferrite repository](https://github.com/JavaPerformance/ferrite). Opening it requires access. The downloads here are public.
+On a Mac, extract the ZIP and open `Ferrite.app`. On Linux, extract the tarball and run `./install.sh` or `./ferrite`.
+
+Ferrite Studio is a ZX Spectrum emulator and game development studio. [Source code, screenshots and user guides](https://github.com/JavaPerformance/ferrite)
